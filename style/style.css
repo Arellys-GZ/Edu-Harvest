@@ -1,0 +1,14 @@
+body{
+    background-color: #D2E8C5;
+}
+.navbar{
+    padding-bottom: 20px;
+    padding-top: 20px;
+    
+}
+.nav-link, .navbar-brand{
+    font-size: 22px;
+    font-family: sans-serif;
+}
+.navbar-brand{
+}
