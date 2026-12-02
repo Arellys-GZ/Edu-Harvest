@@ -1,14 +1,53 @@
 body{
-    background-color: #D2E8C5;
+    background-color: #c1e4ad;
 }
-.navbar{
-    padding-bottom: 20px;
-    padding-top: 20px;
+.sidebar{
+    background-color: #70cb3b !important;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    gap:8px;
+    display: inline-flex;
+    width: 100%; 
+    align-items: center;
+    z-index: 100;
     
 }
 .nav-link, .navbar-brand{
-    font-size: 22px;
     font-family: sans-serif;
+    color: white;
 }
 .navbar-brand{
+    font-size: 25px;
+}
+.login{
+    align-items: right;
+    position: relative;
+    margin-left: auto;
+    margin-right: 18px;
+    list-style: none;
+}
+.sidebar-inferior{
+    background-color: #252525 !important;
+    color: white !important;
+    gap:16px;
+    width: 100%; 
+    z-index: 100;
+}
+.contenedor{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:16px
+}
+.d-block{
+    object-fit: cover;
+    object-position: center;
+    height: 400px;
+}
+.d-block img{
+    width: 100%;
+    margin: 100%;
+
 }
