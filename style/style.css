@@ -43,6 +43,9 @@ body{
     border-color: none;
     border-radius: 10%;
     box-shadow: none;
+    text-decoration: none;
+    color: black;
+    border: 2px outset #767676;
 }
 .btn-agregar:hover{
     background-color: rgb(205, 255, 196);

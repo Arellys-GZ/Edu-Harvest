@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(to right, #3e7123, #8dd857);
+}
+
+html {
+    justify-content: center;
+    place-items: center;
+    height: 100%;
+    margin: 0;
+    display: flex;
+}
+input, select{
+    width: 100%;
+}
+.formulario-UCA {
+    background-color: aliceblue;
+    padding-left: 200px;
+    padding-right: 200px;
+    border-radius: 6%;
+    padding-bottom: 4%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.titulo{
+    padding-bottom: 10px;
+    padding-top: 20px;
+    font-size: 30px;
+}
+.btn-form{
+    white-space: nowrap;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    background-color: #70cb3b;
+    box-shadow: none;
+    text-decoration: none;
+    color: black;
+    border: 2px outset #767676;
+}
