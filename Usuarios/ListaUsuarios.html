@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sidebar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/Index/Index.html">Edu-Harvest</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="login">
+                <li class=" ">
+                    <a class="nav-link dark login" aria-current="" href="Login.html">Login</a>
+                </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg sidebar-inferior">
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav contenedor">
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Informativo/Informativo.html">Informativo</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Cultivos/ListaCultivos.html">Cultivos</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Actividades/ListaActividades.html">Actividades</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Inventario/ListaInventario.html">Inventario</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Produccion/ListaProduccion.html">Producción</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Ventas/ListaVentas.html">Ventas</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Reportes/Reportes.html">Reportes</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Usuarios/ListaUsuarios.html">Usuarios</a>
+                </li>
+
+
+        </div>
+    </nav>
+    <div class="agregar-buscar">
+        <button class="btn-agregar">Agregar usuarios</button>
+        <section class="container-search">
+            <form class="hstack gap-2 search" role="search">
+                <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn-solid btn-icon theme-secondary btn-agregar" type="submit">
+                    Buscar
+                </button>
+            </form>
+        </section>
+    </div>
+    <div class="tablas-Usuario">
+        <table class="table table-Usuario">
+            <thead>
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Nombre Completo</th>
+                    <th scope="col">Nombre de usuario</th>
+                    <th scope="col">Correo</th>
+                    <th scope="col">Rol</th>
+                    <th scope="col">Estado</th>
+                    <th scope="col">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">1</th>
+                    <td>Ana Jiménez Soto</td>
+                    <td>ajimenez</td>
+                    <td>ana.jimenez@ejemplo.com</td>
+                    <td>Administrador</td>
+                    <td>Activo</td>
+                    <td>
+                        <button>Detalles</button>
+                    </td>
+
+                </tr>
+                <tr>
+                    <th scope="row">2</th>
+                    <td>Laura Mora Vargas</td>
+                    <td>lmora</td>
+                    <td>laura.mora@ejemplo.com</td>
+                    <td>Docente</td>
+                    <td>Activo</td>
+                    <td>
+                        <button>Detalles</button>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">3</th>
+                    <td>Carlos Rojas Pérez</td>
+                    <td>crojas</td>
+                    <td>carlos.rojas@ejemplo.com</td>
+                    <td>Docente</td>
+                    <td>Inactivo</td>
+                    <td>
+                        <button>Detalles</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

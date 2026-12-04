@@ -19,6 +19,10 @@ body{
 .navbar-brand{
     font-size: 25px;
 }
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
 .login{
     align-items: right;
     position: relative;
@@ -27,11 +31,63 @@ body{
     list-style: none;
 }
 .sidebar-inferior{
-    background-color: #252525 !important;
-    color: white !important;
-    gap:16px;
+    background-color: #252525;
+    color: white;
     width: 100%; 
     z-index: 100;
+}
+.btn-agregar{
+    white-space: nowrap;
+    padding: 5px;
+    background-color: #70cb3b;
+    border-color: none;
+    border-radius: 10%;
+    box-shadow: none;
+}
+.btn-agregar:hover{
+    background-color: rgb(205, 255, 196);
+}
+.agregar-buscar{
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    margin-top: 20px;
+}
+.vista-actividades{
+    background-color: #252525 !important;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 20px;
+}
+.btn-dCultivos{
+    justify-content: center;
+}
+.navbar-collapse{
+    justify-content: center;
+}
+.img-cultivos{
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+.btn-DCul{
+    margin-bottom: 10px;
+}
+
+.grid{
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 20px;
+}
+.card{
+    width: auto;
+    height: auto;
+    text-align: left;
+    margin-top: 10px;
+}
+.card:hover{
+    cursor: default;
 }
 .contenedor{
     display: flex;
@@ -44,10 +100,43 @@ body{
 .d-block{
     object-fit: cover;
     object-position: center;
-    height: 400px;
+    height: 300px;
 }
 .d-block img{
     width: 100%;
     margin: 100%;
+}
 
+.botones{
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.btn-navbar:hover{
+    color: #838383;
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+.container-search{
+    justify-content: right;
+    object-position: left;
+    display: flex;
+    width: 90%;
+}
+.tablas .table th,
+.tablas .table td {
+    box-shadow: none;
+    border-color: black;
+}
+.tablas-Usuario{
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 20px;
+}
+.table-Usuario{
+    border-color: #838383;
+}
+.btn-meses{
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
 }

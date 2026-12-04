@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sidebar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/Index/Index.html">Edu-Harvest</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="login">
+                <li class=" ">
+                    <a class="nav-link dark login" aria-current="" href="/Usuarios/Login.html">Login</a>
+                </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg sidebar-inferior">
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav contenedor">
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page"
+                        href="/Informativo/Informativo.html">Informativo</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Cultivos/ListaCultivos.html">Cultivos</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page"
+                        href="/Actividades/ListaActividades.html">Actividades</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page"
+                        href="/Inventario/ListaInventario.html">Inventario</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page"
+                        href="/Produccion/ListaProduccion.html">Producción</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Ventas/ListaVentas.html">Ventas</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Reportes/Reportes.html">Reportes</a>
+                </li>
+                <li class="nav-item botones">
+                    <a class="nav-link btn-navbar" aria-current="page" href="/Usuarios/ListaUsuarios.html">Usuarios</a>
+                </li>
+
+
+        </div>
+    </nav>
+    <div class="agregar-buscar">
+        <button class="btn-agregar">Agregar actividades</button>
+        <section class="container-search">
+            <form class="hstack gap-2 search" role="search">
+                <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn-solid btn-icon theme-secondary btn-agregar" type="submit">
+                    Buscar
+                </button>
+            </form>
+        </section>
+    </div>
+    <div class="vista-actividades">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active btn-meses" id="enero-tab" data-bs-toggle="tab" data-bs-target="#enero-tab-pane"
+                    type="button" role="tab" aria-controls="enero-tab-pane" aria-selected="true">Enero</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="febrero-tab" data-bs-toggle="tab" data-bs-target="#febrero-tab-pane"
+                    type="button" role="tab" aria-controls="febrero-tab-pane" aria-selected="true">Febrero</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="marzo-tab" data-bs-toggle="tab" data-bs-target="#marzo-tab-pane"
+                    type="button" role="tab" aria-controls="marzo-tab-pane" aria-selected="true">Marzo</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="abril-tab" data-bs-toggle="tab" data-bs-target="#abril-tab-pane"
+                    type="button" role="tab" aria-controls="abril-tab-pane" aria-selected="true">Abril</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="mayo-tab" data-bs-toggle="tab" data-bs-target="#mayo-tab-pane"
+                    type="button" role="tab" aria-controls="mayo-tab-pane" aria-selected="true">Mayo</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="junio-tab" data-bs-toggle="tab" data-bs-target="#junio-tab-pane"
+                    type="button" role="tab" aria-controls="junio-tab-pane" aria-selected="true">Junio</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="julio-tab" data-bs-toggle="tab" data-bs-target="#julio-tab-pane"
+                    type="button" role="tab" aria-controls="julio-tab-pane" aria-selected="true">Julio</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="agosto-tab" data-bs-toggle="tab" data-bs-target="#agosto-tab-pane"
+                    type="button" role="tab" aria-controls="agosto-tab-pane" aria-selected="true">Agosto</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="setiembre-tab" data-bs-toggle="tab" data-bs-target="#setiembre-tab-pane"
+                    type="button" role="tab" aria-controls="setiembre-tab-pane" aria-selected="true">Septiembre</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="octubre-tab" data-bs-toggle="tab" data-bs-target="#octubre-tab-pane"
+                    type="button" role="tab" aria-controls="octubre-tab-pane" aria-selected="true">Octubre</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="noviembre-tab" data-bs-toggle="tab" data-bs-target="#noviembre-tab-pane"
+                    type="button" role="tab" aria-controls="noviembre-tab-pane" aria-selected="true">Noviembre</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link btn-meses" id="diciembre-tab" data-bs-toggle="tab" data-bs-target="#diciembre-tab-pane"
+                    type="button" role="tab" aria-controls="diciembre-tab-pane" aria-selected="true">Diciembre</button>
+            </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+            <div class="tab-pane show active" id="enero-tab-pane" role="tabpanel" aria-labelledby="home-tab"
+                tabindex="0">
+
+                <div class="tablas">
+                    <table class="table">
+                        <thead>
+                            <tr class="theme-primary">
+                                <th scope="col">Id</th>
+                                <th scope="col">Fecha</th>
+                                <th scope="col">Tipo</th>
+                                <th scope="col">Descripcion</th>
+                                <th scope="col">Grupo</th>
+                                <th scope="col">Profesor</th>
+                                <th scope="col">Cultivo</th>
+                                <th scope="col">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>24/01/2026</td>
+                                <td>Actividad</td>
+                                <td>Trasplante de plántulas a la torre</td>
+                                <td>8A</td>
+                                <td>Guillermo Diáz</td>
+                                <td>Lechuga romana</td>
+                                <td>
+                                    <button>Detalles</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>26/01/2026</td>
+                                <td>Mantenimiento</td>
+                                <td>Limpieza de canales y revisión de la solución nutritivao</td>
+                                <td>9B</td>
+                                <td>Ruben Doblas</td>
+                                <td>Mantenimiento general</td>
+                                <td>
+                                    <button>Detalles</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>28/01/2026</td>
+                                <td>Actividad</td>
+                                <td>Medición de crecimiento y registro de observaciones</td>
+                                <td>7C</td>
+                                <td>Samuel de Luque</td>
+                                <td>Tomate cherry</td>
+                                <td>
+                                    <button>Detalles</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
