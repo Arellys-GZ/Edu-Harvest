@@ -1,203 +1,32 @@
 <!DOCTYPE html>
+
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="/style/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Actividades y mantenimiento | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="actividades edu-diseno-unificado" data-edu-seccion="actividades">
+<div class="actividades-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="actividades-cuerpo">
+<header class="actividades-superior"><div class="edu-page-title"><p class="actividades-subtitulo">ORGANIZACIÓN DE LA HUERTA</p><h1>Actividades y mantenimiento</h1><p>Consulte las labores realizadas por docentes y estudiantes en la huerta.</p></div><div class="actividades-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="actividades-avatar">AM</span></div></header>
+<main class="actividades-contenido">
+<section aria-label="Resumen de labores" class="actividades-resumen"><article><strong>06</strong><span>Registros</span></article><article><strong>04</strong><span>Actividades</span></article><article><strong>02</strong><span>Mantenimientos</span></article><article><strong>04</strong><span>Secciones</span></article></section>
 
-<body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary sidebar">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="/Index/Index.html">Edu-Harvest</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="login">
-                <li class=" ">
-                    <a class="nav-link dark login" aria-current="" href="/Usuarios/Login.html">Login</a>
-                </li>
-                </ul>
-
-            </div>
-        </div>
-    </nav>
-
-    <nav class="navbar navbar-expand-lg sidebar-inferior">
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav contenedor">
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page"
-                        href="/Informativo/Informativo.html">Informativo</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Cultivos/ListaCultivos.html">Cultivos</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page"
-                        href="/Actividades/ListaActividades.html">Actividades</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page"
-                        href="/Inventario/ListaInventario.html">Inventario</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page"
-                        href="/Produccion/ListaProduccion.html">Producción</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Ventas/ListaVentas.html">Ventas</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Reportes/Reportes.html">Reportes</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Usuarios/ListaUsuarios.html">Usuarios</a>
-                </li>
-
-
-        </div>
-    </nav>
-    <div class="agregar-buscar">
-        <a class="btn-agregar" href="/Actividades/FormActividades.html">Agregar actividades</a>
-        <section class="container-search">
-            <form class="hstack gap-2 search" role="search">
-                <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
-                <button class="btn-solid btn-icon theme-secondary btn-agregar" type="submit">
-                    Buscar
-                </button>
-            </form>
-        </section>
-    </div>
-    <div class="vista-actividades">
-        <ul class="nav nav-tabs" id="myTab" role="tablist">
-            <li class="nav-item" role="presentation">
-                <button class="nav-link active btn-meses" id="enero-tab" data-bs-toggle="tab" data-bs-target="#enero-tab-pane"
-                    type="button" role="tab" aria-controls="enero-tab-pane" aria-selected="true">Enero</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="febrero-tab" data-bs-toggle="tab" data-bs-target="#febrero-tab-pane"
-                    type="button" role="tab" aria-controls="febrero-tab-pane" aria-selected="true">Febrero</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="marzo-tab" data-bs-toggle="tab" data-bs-target="#marzo-tab-pane"
-                    type="button" role="tab" aria-controls="marzo-tab-pane" aria-selected="true">Marzo</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="abril-tab" data-bs-toggle="tab" data-bs-target="#abril-tab-pane"
-                    type="button" role="tab" aria-controls="abril-tab-pane" aria-selected="true">Abril</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="mayo-tab" data-bs-toggle="tab" data-bs-target="#mayo-tab-pane"
-                    type="button" role="tab" aria-controls="mayo-tab-pane" aria-selected="true">Mayo</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="junio-tab" data-bs-toggle="tab" data-bs-target="#junio-tab-pane"
-                    type="button" role="tab" aria-controls="junio-tab-pane" aria-selected="true">Junio</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="julio-tab" data-bs-toggle="tab" data-bs-target="#julio-tab-pane"
-                    type="button" role="tab" aria-controls="julio-tab-pane" aria-selected="true">Julio</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="agosto-tab" data-bs-toggle="tab" data-bs-target="#agosto-tab-pane"
-                    type="button" role="tab" aria-controls="agosto-tab-pane" aria-selected="true">Agosto</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="setiembre-tab" data-bs-toggle="tab" data-bs-target="#setiembre-tab-pane"
-                    type="button" role="tab" aria-controls="setiembre-tab-pane" aria-selected="true">Septiembre</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="octubre-tab" data-bs-toggle="tab" data-bs-target="#octubre-tab-pane"
-                    type="button" role="tab" aria-controls="octubre-tab-pane" aria-selected="true">Octubre</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="noviembre-tab" data-bs-toggle="tab" data-bs-target="#noviembre-tab-pane"
-                    type="button" role="tab" aria-controls="noviembre-tab-pane" aria-selected="true">Noviembre</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="diciembre-tab" data-bs-toggle="tab" data-bs-target="#diciembre-tab-pane"
-                    type="button" role="tab" aria-controls="diciembre-tab-pane" aria-selected="true">Diciembre</button>
-            </li>
-        </ul>
-        <div class="tab-content" id="myTabContent">
-            <div class="tab-pane show active" id="enero-tab-pane" role="tabpanel" aria-labelledby="home-tab"
-                tabindex="0">
-
-                <div class="tablas">
-                    <table class="table">
-                        <thead>
-                            <tr class="theme-primary">
-                                <th scope="col">Id</th>
-                                <th scope="col">Fecha</th>
-                                <th scope="col">Tipo</th>
-                                <th scope="col">Descripcion</th>
-                                <th scope="col">Grupo</th>
-                                <th scope="col">Profesor</th>
-                                <th scope="col">Cultivo</th>
-                                <th scope="col">Acciones</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">1</th>
-                                <td>24/01/2026</td>
-                                <td>Actividad</td>
-                                <td>Trasplante de plántulas a la torre</td>
-                                <td>8A</td>
-                                <td>Guillermo Diáz</td>
-                                <td>Lechuga romana</td>
-                                <td>
-                                    <button>Detalles</button>
-                                </td>
-                            </tr>
-                            <tr>
-                                <th scope="row">2</th>
-                                <td>26/01/2026</td>
-                                <td>Mantenimiento</td>
-                                <td>Limpieza de canales y revisión de la solución nutritivao</td>
-                                <td>9B</td>
-                                <td>Ruben Doblas</td>
-                                <td>Mantenimiento general</td>
-                                <td>
-                                    <button>Detalles</button>
-                                </td>
-                            </tr>
-                            <tr>
-                                <th scope="row">3</th>
-                                <td>28/01/2026</td>
-                                <td>Actividad</td>
-                                <td>Medición de crecimiento y registro de observaciones</td>
-                                <td>7C</td>
-                                <td>Samuel de Luque</td>
-                                <td>Tomate cherry</td>
-                                <td>
-                                    <button>Detalles</button>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-
-
+<section class="actividades-bloque"><div class="actividades-bloque-cabecera">
+<div><p class="actividades-subtitulo">LABORES REGISTRADAS</p><h2>Registro de actividades</h2><p>Trabajos de la huerta, mantenimientos y grupos participantes.</p></div>
+<div class="edu-seccion-acciones">
+<a class="actividades-boton-secundario" href="#historial">Ver historial</a>
+<a class="actividades-boton-principal" href="FormActividades.html"><span>＋</span> Registrar labor</a>
+</div>
+</div>
+<div class="actividades-filtros"><label>Buscar actividad<input placeholder="Nombre, profesor o cultivo" type="search"/></label><label>Tipo<select><option>Todos</option><option>Actividad</option><option>Mantenimiento</option></select></label><label>Sección<select><option>Todas</option><option>7-1</option><option>7-2</option><option>8-1</option><option>8-2</option><option>Sin sección</option></select></label><label>Fecha<input type="date"/></label></div>
+<div class="actividades-tabla-contenedor"><table class="actividades-tabla"><thead><tr><th>LABOR REALIZADA</th><th>TIPO</th><th>FECHA Y HORA</th><th>RESPONSABLE</th><th>SECCIONES</th><th>ACCIÓN</th></tr></thead><tbody><tr><td><strong>Revisión del sistema de riego</strong><small>Lechuga · Cama 1</small></td><td><span class="actividades-tipo">Actividad</span></td><td>05/12/2026<small>08:20</small></td><td>Beatriz Pinzón</td><td><span class="actividades-seccion">7-1 · 8-2</span></td><td><a class="actividades-ver" href="DetalleActividad.html">Ver detalle <span>→</span></a></td></tr><tr><td><strong>Limpieza de tuberías</strong><small>Área de riego</small></td><td><span class="actividades-tipo mantenimiento">Mantenimiento</span></td><td>04/12/2026<small>09:10</small></td><td>Nicolás Mora</td><td><span class="actividades-seccion">Sin sección</span></td><td><span class="actividades-sin-accion">—</span></td></tr><tr><td><strong>Inspección de plagas</strong><small>Tomate · Cama 2</small></td><td><span class="actividades-tipo">Actividad</span></td><td>03/12/2026<small>10:00</small></td><td>Marcela Valencia</td><td><span class="actividades-seccion">8-2</span></td><td><span class="actividades-sin-accion">—</span></td></tr><tr><td><strong>Cambio de nutrientes</strong><small>Sistema hidropónico</small></td><td><span class="actividades-tipo mantenimiento">Mantenimiento</span></td><td>02/12/2026<small>08:45</small></td><td>Patricia Fernández</td><td><span class="actividades-seccion">7-2</span></td><td><span class="actividades-sin-accion">—</span></td></tr><tr><td><strong>Limpieza de herramientas</strong><small>Área de herramientas</small></td><td><span class="actividades-tipo">Actividad</span></td><td>01/12/2026<small>11:15</small></td><td>Hugo Lombardi</td><td><span class="actividades-seccion">8-1</span></td><td><span class="actividades-sin-accion">—</span></td></tr><tr><td><strong>Revisión de hojas</strong><small>Espinaca · Cama 3</small></td><td><span class="actividades-tipo">Actividad</span></td><td>28/11/2026<small>07:30</small></td><td>Beatriz Pinzón</td><td><span class="actividades-seccion">7-1</span></td><td><span class="actividades-sin-accion">—</span></td></tr></tbody></table></div></section>
+<section class="actividades-bloque actividades-historial" id="historial"><div class="actividades-bloque-cabecera"><div><p class="actividades-subtitulo">CONSULTA HISTÓRICA</p><h2>Historial de labores</h2><p>Consulte el trabajo realizado anteriormente en la huerta.</p></div><a class="actividades-boton-secundario" href="FormActividades.html">Nueva labor</a></div>
+<div class="actividades-historial-registros"><article><div class="actividades-fecha-caja"><strong>26</strong><span>NOV</span></div><div><strong>Desinfección de recipientes</strong><p>Mantenimiento · Responsable: Nicolás Mora · Sin sección</p></div><span class="actividades-tipo mantenimiento">Mantenimiento</span></article><article><div class="actividades-fecha-caja"><strong>21</strong><span>NOV</span></div><div><strong>Revisión del crecimiento de fresas</strong><p>Actividad · Responsable: Marcela Valencia · 8-2</p></div><span class="actividades-tipo">Actividad</span></article></div></section><footer class="actividades-footer">EdU Harvest · Liceo Rural Palmera</footer></main>
+</div>
+</div>
 </body>
-
 </html>

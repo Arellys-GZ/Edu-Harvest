@@ -1,134 +1,190 @@
 <!DOCTYPE html>
+
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="/style/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Usuarios y roles | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="usuarios edu-diseno-unificado" data-edu-seccion="usuarios">
+<div class="usuarios-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="usuarios-cuerpo">
+<header class="usuarios-superior"><div class="edu-page-title">
+<p class="usuarios-subtitulo">ADMINISTRACIÓN DEL SISTEMA</p>
+<h1>Usuarios y roles</h1>
+<p>Consulte y administre las cuentas del personal de la huerta escolar.</p>
+</div>
 
-<body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary sidebar">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="/Index/Index.html">Edu-Harvest</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+<div class="usuarios-perfil">
+<div>
+<strong>Armando Mendoza</strong>
+<small>Administrador</small>
+</div>
+<span class="usuarios-avatar">AM</span>
+</div>
+</header>
+<main class="usuarios-contenido">
 
-            <div class="login">
-                <li class=" ">
-                    <a class="nav-link dark login" aria-current="" href="Login.html">Login</a>
-                </li>
-                </ul>
+<div aria-label="Resumen de usuarios" class="usuarios-resumen">
+<div class="usuarios-resumen-tarjeta">
+<div>
+<span>Total de usuarios</span>
+<strong>06</strong>
+<small>Cuentas registradas</small>
+</div>
+<span class="usuarios-resumen-icono">♧</span>
+</div>
+<div class="usuarios-resumen-tarjeta">
+<div>
+<span>Profesores</span>
+<strong>05</strong>
+<small>Personal docente</small>
+</div>
+<span class="usuarios-resumen-icono">✎</span>
+</div>
+<div class="usuarios-resumen-tarjeta">
+<div>
+<span>Administrador</span>
+<strong>01</strong>
+<small>Dirección del centro educativo</small>
+</div>
+<span class="usuarios-resumen-icono">✧</span>
+</div>
+</div>
 
-            </div>
-        </div>
-    </nav>
-
-    <nav class="navbar navbar-expand-lg sidebar-inferior">
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav contenedor">
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Informativo/Informativo.html">Informativo</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Cultivos/ListaCultivos.html">Cultivos</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Actividades/ListaActividades.html">Actividades</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Inventario/ListaInventario.html">Inventario</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Produccion/ListaProduccion.html">Producción</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Ventas/ListaVentas.html">Ventas</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Reportes/Reportes.html">Reportes</a>
-                </li>
-                <li class="nav-item botones">
-                    <a class="nav-link btn-navbar" aria-current="page" href="/Usuarios/ListaUsuarios.html">Usuarios</a>
-                </li>
-
-
-        </div>
-    </nav>
-    <div class="agregar-buscar">
-        <a class="btn-agregar" href="/Usuarios/FormUsuarios.html">Agregar usuarios</a>
-        <section class="container-search">
-            <form class="hstack gap-2 search" role="search">
-                <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
-                <button class="btn-solid btn-icon theme-secondary btn-agregar" type="submit">
-                    Buscar
-                </button>
-            </form>
-        </section>
-    </div>
-    <div class="tablas-Usuario">
-        <table class="table table-Usuario">
-            <thead>
-                <tr>
-                    <th scope="col">Id</th>
-                    <th scope="col">Nombre Completo</th>
-                    <th scope="col">Nombre de usuario</th>
-                    <th scope="col">Correo</th>
-                    <th scope="col">Rol</th>
-                    <th scope="col">Estado</th>
-                    <th scope="col">Acciones</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <th scope="row">1</th>
-                    <td>Ana Jiménez Soto</td>
-                    <td>ajimenez</td>
-                    <td>ana.jimenez@ejemplo.com</td>
-                    <td>Administrador</td>
-                    <td>Activo</td>
-                    <td>
-                        <button>Detalles</button>
-                    </td>
-
-                </tr>
-                <tr>
-                    <th scope="row">2</th>
-                    <td>Laura Mora Vargas</td>
-                    <td>lmora</td>
-                    <td>laura.mora@ejemplo.com</td>
-                    <td>Docente</td>
-                    <td>Activo</td>
-                    <td>
-                        <button>Detalles</button>
-                    </td>
-                </tr>
-                <tr>
-                    <th scope="row">3</th>
-                    <td>Carlos Rojas Pérez</td>
-                    <td>crojas</td>
-                    <td>carlos.rojas@ejemplo.com</td>
-                    <td>Docente</td>
-                    <td>Inactivo</td>
-                    <td>
-                        <button>Detalles</button>
-                    </td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
+<section aria-labelledby="usuarios-titulo-listado" class="usuarios-bloque">
+<div class="usuarios-bloque-cabecera">
+<div>
+<p class="usuarios-subtitulo">DIRECTORIO</p>
+<h2 id="usuarios-titulo-listado">Personal registrado</h2>
+<p>Lista de cuentas creadas para EdU Harvest.</p>
+</div>
+<div class="edu-seccion-acciones">
+<span class="usuarios-total">6 registros</span>
+<a class="usuarios-rec-link" href="SolicitudesRecuperacion.html">Solicitudes de recuperación</a>
+<a class="usuarios-nuevo" href="FormUsuarios.html"><span>＋</span> Nuevo usuario</a>
+</div>
+</div>
+<div class="usuarios-filtros">
+<label class="usuarios-buscar">
+<span>⌕</span>
+<input aria-label="Buscar usuario" placeholder="Buscar por nombre o correo" type="search"/>
+</label>
+<label class="usuarios-filtro-rol">
+<span>Rol</span>
+<select aria-label="Filtrar por rol">
+<option>Todos los roles</option>
+<option>Administrador</option>
+<option>Profesor</option>
+</select>
+</label>
+</div>
+<div class="usuarios-tabla-contenedor">
+<table class="usuarios-tabla">
+<thead>
+<tr>
+<th scope="col">USUARIO</th>
+<th scope="col">CORREO ELECTRÓNICO</th>
+<th scope="col">ROL</th>
+<th scope="col">ESTADO</th>
+<th scope="col">ACCIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="usuarios-persona">
+<span class="usuarios-iniciales">AM</span>
+<div><strong>Armando Mendoza</strong><small>Dirección</small></div>
+</div>
+</td>
+<td class="usuarios-correo">armando@eduharvest.test</td>
+<td><span class="usuarios-rol admin">Administrador</span></td>
+<td><span class="usuarios-estado activo">Activo</span></td>
+<td><span class="usuarios-sin-accion">Cuenta principal</span></td>
+</tr>
+<tr>
+<td>
+<div class="usuarios-persona">
+<span class="usuarios-iniciales">BP</span>
+<div><strong>Beatriz Pinzón Solano</strong><small>Docente</small></div>
+</div>
+</td>
+<td class="usuarios-correo">betty@eduharvest.test</td>
+<td><span class="usuarios-rol">Profesor</span></td>
+<td><span class="usuarios-estado activo">Activo</span></td>
+<td>
+<div class="usuarios-acciones"><button class="usuarios-editar" type="button">Editar</button><button class="usuarios-desactivar" type="button">Desactivar</button></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="usuarios-persona">
+<span class="usuarios-iniciales">MV</span>
+<div><strong>Marcela Valencia</strong><small>Docente</small></div>
+</div>
+</td>
+<td class="usuarios-correo">marcela@eduharvest.test</td>
+<td><span class="usuarios-rol">Profesor</span></td>
+<td><span class="usuarios-estado activo">Activo</span></td>
+<td>
+<div class="usuarios-acciones"><button class="usuarios-editar" type="button">Editar</button><button class="usuarios-desactivar" type="button">Desactivar</button></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="usuarios-persona">
+<span class="usuarios-iniciales">NM</span>
+<div><strong>Nicolás Mora</strong><small>Docente</small></div>
+</div>
+</td>
+<td class="usuarios-correo">nicolas@eduharvest.test</td>
+<td><span class="usuarios-rol">Profesor</span></td>
+<td><span class="usuarios-estado activo">Activo</span></td>
+<td>
+<div class="usuarios-acciones"><button class="usuarios-editar" type="button">Editar</button><button class="usuarios-desactivar" type="button">Desactivar</button></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="usuarios-persona">
+<span class="usuarios-iniciales">PF</span>
+<div><strong>Patricia Fernández</strong><small>Docente</small></div>
+</div>
+</td>
+<td class="usuarios-correo">patricia@eduharvest.test</td>
+<td><span class="usuarios-rol">Profesor</span></td>
+<td><span class="usuarios-estado activo">Activo</span></td>
+<td>
+<div class="usuarios-acciones"><button class="usuarios-editar" type="button">Editar</button><button class="usuarios-desactivar" type="button">Desactivar</button></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="usuarios-persona">
+<span class="usuarios-iniciales">HL</span>
+<div><strong>Hugo Lombardi</strong><small>Docente</small></div>
+</div>
+</td>
+<td class="usuarios-correo">hugo@eduharvest.test</td>
+<td><span class="usuarios-rol">Profesor</span></td>
+<td><span class="usuarios-estado inactivo">Inactivo</span></td>
+<td>
+<div class="usuarios-acciones"><button class="usuarios-editar" type="button">Editar</button><button class="usuarios-activar" type="button">Activar</button></div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="usuarios-tabla-pie">
+<span>Mostrando 6 de 6 usuarios</span>
+</div>
+</section>
+<p class="usuarios-pie">EdU Harvest · Liceo Rural Palmera</p>
+</main>
+</div>
+</div>
 </body>
-
 </html>

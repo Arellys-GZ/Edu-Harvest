@@ -1,50 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
 
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuevo usuario</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="/style/style-forms.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
-
-<body>
-    <div>
-        <form action="" class="formulario-UCA">
-        <span class="titulo">Nueva actividad</span>
-        <label for="">Fecha</label>
-        <input type="date" name="" id="">
-
-        <label for="">Tipo</label>
-        <select id="text" name="opciones" id="">
-            <option value="" disabled selected>Seleccione una opcion</option>
-            <option value="">Actividad</option>
-            <option value="">Mantenimiento</option>
-        </select>
-
-        <label for="">Correo</label>
-        <input type="text" name="" id="">
-
-        <label for="">Nombre de usuario</label>
-        <input type="text" name="" id="">
-
-        <label for="">Contraseña</label>
-        <input type="text" name="" id="">
-
-
-        <a class="btn-form" href="/Actividades/ListaActividades.html">Agregar</a>
-        <a class="btn-form" href="/Actividades/ListaActividades.html">Regresar</a>
-    </form>
-    </div>
-    
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registrar actividad | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="actividades edu-diseno-unificado" data-edu-seccion="actividades">
+<div class="actividades-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="actividades-cuerpo">
+<header class="actividades-superior"><div class="edu-page-title"><p class="actividades-subtitulo">REGISTRO DE LABORES</p><h1>Registrar actividad</h1><p>Documente el trabajo realizado por los docentes y las secciones participantes.</p></div><div class="actividades-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="actividades-avatar">AM</span></div></header>
+<main class="actividades-contenido"><section class="actividades-presentacion edu-acciones-solamente"><a class="actividades-boton-secundario" href="ListaActividades.html">← Volver a actividades</a></section>
+<div class="actividades-form-layout"><form action="#" class="actividades-bloque actividades-form" method="get">
+<div class="actividades-bloque-cabecera"><div><p class="actividades-subtitulo">INFORMACIÓN GENERAL</p><h2>Datos de la labor</h2></div></div>
+<div class="actividades-campos-dos"><label>Nombre de la labor <span>*</span><input name="nombre" placeholder="Ej. Revisión del sistema de riego" required="" type="text"/></label><label>Tipo de registro <span>*</span><select name="tipo" required=""><option value="">Seleccionar tipo</option><option>Actividad</option><option>Mantenimiento</option></select></label><label>Fecha de realización <span>*</span><input name="fecha" required="" type="date"/></label><label>Hora de realización <span>*</span><input name="hora" required="" type="time"/></label><label>Profesor responsable <span>*</span><input name="responsable" readonly="" type="text" value="Armando Mendoza"/></label><label>Cultivo o área relacionada<input name="area" placeholder="Ej. Lechuga · Cama 1" type="text"/></label></div>
+<fieldset class="actividades-secciones"><legend>Secciones participantes <span>*</span></legend><p>Marque los grupos que participaron. Use «Sin sección» cuando la labor la realizó únicamente el personal docente.</p><div class="actividades-opciones-seccion"><label class="actividades-check"><input name="secciones" type="checkbox" value="7-1"/> 7-1</label><label class="actividades-check"><input name="secciones" type="checkbox" value="7-2"/> 7-2</label><label class="actividades-check"><input name="secciones" type="checkbox" value="8-1"/> 8-1</label><label class="actividades-check"><input name="secciones" type="checkbox" value="8-2"/> 8-2</label><label class="actividades-check"><input name="secciones" type="checkbox" value="9-1"/> 9-1</label><label class="actividades-check"><input name="secciones" type="checkbox" value="9-2"/> 9-2</label><label class="actividades-check"><input name="secciones" type="checkbox" value="Sin sección"/> Sin sección</label></div></fieldset>
+<label class="actividades-campo-completo">Descripción del trabajo realizado <span>*</span><textarea name="descripcion" placeholder="Describa qué actividad se realizó, cómo se trabajó y qué resultados se observaron." required="" rows="4"></textarea></label>
+<div class="actividades-form-separador"></div>
+<div class="actividades-bloque-cabecera"><div><p class="actividades-subtitulo">MANTENIMIENTO</p><h2>Materiales utilizados</h2><p>Complete esta parte cuando se hayan utilizado insumos o herramientas consumibles.</p></div></div>
+<div class="actividades-materiales"><label>Tipo de mantenimiento <select name="tipo_mantenimiento"><option value="">Seleccionar si corresponde</option><option>Limpieza</option><option>Desinfección</option><option>Reparación</option><option>Control de plagas</option><option>Otro</option></select></label><div class="actividades-material-fila"><label>Material<select name="material_1"><option value="">Sin materiales</option><option>Solución nutritiva</option><option>Insecticida</option><option>Guantes</option><option>Desinfectante</option></select></label><label>Cantidad<input min="0" name="cantidad_1" placeholder="Ej. 2" step="0.01" type="number"/></label><label>Unidad<input name="unidad_1" placeholder="Ej. litros" type="text"/></label></div><div class="actividades-material-fila"><label>Otro material<select name="material_2"><option value="">Sin materiales</option><option>Solución nutritiva</option><option>Insecticida</option><option>Guantes</option><option>Desinfectante</option></select></label><label>Cantidad<input min="0" name="cantidad_2" placeholder="0" step="0.01" type="number"/></label><label>Unidad<input name="unidad_2" placeholder="Ej. unidades" type="text"/></label></div></div>
+<label class="actividades-campo-completo">Observaciones adicionales<textarea name="observaciones" placeholder="Anote hallazgos o recomendaciones para las siguientes visitas." rows="3"></textarea></label>
+<div class="actividades-acciones-form"><a class="actividades-boton-secundario" href="ListaActividades.html">Cancelar</a><button class="actividades-boton-principal" type="button">Guardar registro</button></div>
+</form><aside class="actividades-ayuda"><section class="actividades-bloque"><p class="actividades-subtitulo">PARTICIPACIÓN ESTUDIANTIL</p><h2>Secciones de la huerta</h2><p>Registre los grupos que participaron para consultar sus labores por sección, fecha o profesor.</p><div class="actividades-ayuda-secciones"><span>7-1</span><span>7-2</span><span>8-1</span><span>8-2</span></div></section><section class="actividades-ayuda-verde"><p class="actividades-subtitulo">REGISTRO DE MANTENIMIENTO</p><h2>Control de insumos</h2><p>Cuando una labor de mantenimiento consuma materiales, anote el nombre y la cantidad utilizada para llevar el control del inventario.</p></section></aside></div><footer class="actividades-footer">EdU Harvest · Liceo Rural Palmera</footer></main>
+</div>
+</div>
 </body>
-
 </html>
