@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registrar gasto | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="ventas edu-diseno-unificado" data-edu-seccion="ventas">
+<div class="ventas-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="ventas-cuerpo">
+<header class="ventas-superior"><div class="edu-page-title"><p class="ventas-subtitulo">NUEVO REGISTRO</p><h1>Registrar gasto</h1><p>Registre un gasto relacionado con la huerta escolar.</p></div><div class="ventas-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="ventas-avatar">AM</span></div></header>
+<main class="ventas-contenido">
+<section class="ventas-presentacion edu-acciones-solamente"><div class="ventas-acciones-superiores"><a class="ventas-boton-secundario" href="ListaGastos.html">← Volver a gastos</a></div></section><nav aria-label="Secciones financieras" class="ventas-pestanas"><a href="ResumenFinanciero.html">Resumen</a><a href="ListaVentas.html">Ventas</a><a aria-current="page" class="activo" href="ListaGastos.html">Gastos</a></nav><div class="ventas-form-layout"><section class="ventas-bloque"><p class="ventas-subtitulo">DATOS DEL GASTO</p><h2>Información del egreso</h2><form class="ventas-formulario"><div class="ventas-campos-dos">
+<label for="fecha-gasto">Fecha <em>*</em><input id="fecha-gasto" required="" type="date" value="2026-12-05"/></label>
+<label for="categoria-gasto">Categoría <em>*</em><select id="categoria-gasto" required=""><option value="">Seleccionar categoría</option><option>Insumos</option><option>Mantenimiento</option><option>Semillas</option><option>Herramientas</option><option>Materiales</option><option>Equipos</option><option>Otros</option></select></label>
+<label for="concepto-gasto">Concepto <em>*</em><input id="concepto-gasto" placeholder="Ej. Compra de nutrientes" required="" type="text"/></label>
+<label for="monto-gasto">Monto (₡) <em>*</em><input id="monto-gasto" min="0" placeholder="Ej. 4000" required="" step="1" type="number"/></label>
+<label for="metodo-pago-gasto">Método de pago <em>*</em>
+<select id="metodo-pago-gasto" name="metodo_pago" required="">
+<option value="">Seleccionar método de pago</option>
+<option value="efectivo">Efectivo</option>
+<option value="tarjeta">Tarjeta</option>
+<option value="sinpe_movil">SINPE Móvil</option>
+<option value="trueque">Trueque</option>
+</select>
+</label>
+<label for="proveedor-gasto">Proveedor<input id="proveedor-gasto" placeholder="Opcional" type="text"/></label>
+<label for="comprobante-gasto">Adjuntar comprobante<input accept="image/png,image/jpeg,application/pdf" id="comprobante-gasto" type="file"/></label></div>
+<label for="observaciones-gasto">Observaciones<textarea id="observaciones-gasto" placeholder="Detalle del gasto o del material adquirido" rows="4"></textarea></label>
+<div class="ventas-form-acciones"><a class="ventas-boton-secundario" href="ListaGastos.html">Cancelar</a><button class="ventas-boton-principal" type="button">Guardar gasto</button></div></form></section><aside class="ventas-bloque ventas-ayuda"><p class="ventas-subtitulo">ORGANIZACIÓN FINANCIERA</p><h2>Categorías de gasto</h2><p>Registre la compra o reparación con un concepto claro para facilitar las consultas y reportes.</p><dl class="ventas-datos"><div><dt>Insumos</dt><dd>Fertilizantes y nutrientes</dd></div><div><dt>Mantenimiento</dt><dd>Reparaciones de la huerta</dd></div><div><dt>Materiales</dt><dd>Herramientas y suministros</dd></div></dl><a class="ventas-boton-secundario ventas-boton-ancho" href="ListaGastos.html">Ver gastos</a></aside></div>
+<footer class="ventas-footer">EdU Harvest · Liceo Rural Palmera</footer>
+</main>
+</div>
+</div>
+</body>
+</html>

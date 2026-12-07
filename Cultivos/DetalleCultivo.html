@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalle de cultivo | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="cultivos.js"></script>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="cultivos edu-diseno-unificado" data-edu-seccion="cultivos">
+<div class="cultivos-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="cultivos-cuerpo">
+<header class="cultivos-superior"><div class="edu-page-title"><p class="cultivos-subtitulo">INFORMACIÓN Y SEGUIMIENTO</p><h1>Detalle del cultivo</h1><p>Consulte la siembra y agregue observaciones a su historial.</p></div>
+
+<div class="cultivos-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="cultivos-avatar">AM</span></div>
+</header>
+<main class="cultivos-contenido">
+<div class="cultivos-presentacion edu-acciones-solamente">
+
+<a class="cultivos-boton-secundario" href="ListaCultivos.html">← Volver a cultivos</a>
+</div>
+<section class="cultivos-detalle-cabecera cultivos-bloque">
+<img alt="Fotografía del cultivo" id="detalle-imagen" src="assets/lechuga.jpg"/>
+<div><p class="cultivos-subtitulo" id="detalle-codigo">CULTIVO</p><h2 id="detalle-especie">Lechuga</h2><span class="cultivos-estado crecimiento" id="detalle-estado">En crecimiento</span></div>
+<details class="cultivos-menu-acciones"><summary aria-label="Opciones del cultivo" title="Opciones del cultivo">⋮</summary><div class="cultivos-menu-desplegable"><a href="FormCultivos.html" id="detalle-editar">Editar cultivo</a><button id="detalle-finalizar" popovertarget="modal-finalizar" type="button">Finalizar cultivo</button></div></details>
+</section>
+<div class="cultivos-detalle-columnas">
+<section class="cultivos-bloque cultivos-detalle-info"><h2>Información del cultivo</h2>
+<dl>
+<div><dt>Fecha de inicio:</dt><dd id="detalle-inicio"></dd></div>
+<div><dt>Fecha estimada de cosecha:</dt><dd id="detalle-estimada"></dd></div>
+<div><dt>Fecha de fin:</dt><dd id="detalle-fin">Pendiente</dd></div>
+<div><dt>Cantidad sembrada:</dt><dd id="detalle-cantidad"></dd></div>
+<div><dt>Unidad de medida:</dt><dd id="detalle-unidad"></dd></div>
+<div><dt>Ubicación:</dt><dd id="detalle-ubicacion"></dd></div>
+<div><dt>Responsable:</dt><dd id="detalle-responsable"></dd></div>
+<div><dt>Resultado:</dt><dd id="detalle-resultado">Pendiente</dd></div>
+</dl>
+<div class="cultivos-notas-iniciales"><h3>Observaciones iniciales</h3><p id="detalle-notas"></p></div>
+</section>
+<section class="cultivos-bloque cultivos-detalle-seguimiento"><h2>Seguimiento</h2>
+<ol class="cultivos-linea-tiempo" id="lista-observaciones"></ol>
+<form class="cultivos-form-observacion" id="form-observacion">
+<label for="nueva-observacion">Nueva observación</label>
+<textarea id="nueva-observacion" maxlength="400" placeholder="Escriba la observación del cultivo..." required="" rows="3"></textarea>
+<div class="cultivos-observacion-acciones"><button class="cultivos-boton-principal" type="submit">Guardar observación</button></div>
+</form>
+</section>
+</div>
+<div aria-labelledby="titulo-finalizar" class="cultivos-popover" id="modal-finalizar" popover="auto" role="dialog">
+<div class="cultivos-popover-cabecera"><h2 id="titulo-finalizar">Finalizar cultivo</h2><button aria-label="Cerrar" class="cultivos-cerrar" popovertarget="modal-finalizar" popovertargetaction="hide" type="button">×</button></div>
+<p>Seleccione el resultado del cultivo y complete la información correspondiente.</p>
+<form id="form-finalizar">
+<div class="cultivos-opcion-fin"><label><input checked="" name="resultado" type="radio" value="cosecha"/> <strong>Cosecha exitosa</strong></label><p>El cultivo produjo una cosecha.</p><div class="cultivos-opcion-campos cultivos-campos-exito"><label for="cantidad-cosechada">Cantidad cosechada</label><input id="cantidad-cosechada" min="1" placeholder="Ej. 24" type="number"/><small id="unidad-cosechada">Se utilizará la unidad registrada.</small></div></div>
+<div class="cultivos-opcion-fin"><label><input name="resultado" type="radio" value="perdida"/> <strong>Pérdida del cultivo</strong></label><p>El cultivo no llegó a cosecha.</p><div class="cultivos-opcion-campos cultivos-campos-perdida"><label for="motivo-perdida">Motivo de la pérdida</label><textarea id="motivo-perdida" placeholder="Ej. Afectado por plagas o condiciones climáticas" rows="3"></textarea></div></div>
+<div class="cultivos-popover-botones"><button class="cultivos-boton-secundario" popovertarget="modal-finalizar" popovertargetaction="hide" type="button">Cancelar</button><button class="cultivos-boton-principal" type="submit">Finalizar</button></div>
+</form>
+</div>
+<footer class="cultivos-footer">EdU Harvest · Liceo Rural Palmera</footer>
+</main>
+</div>
+</div>
+</body>
+</html>

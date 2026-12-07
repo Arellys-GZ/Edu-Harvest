@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi perfil | EdU Harvest</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../Menu/menu.js" defer></script>
+</head>
+<body class="usuarios mi-perfil edu-diseno-unificado" data-edu-seccion="perfil">
+    <div class="usuarios-estructura">
+        <aside class="edu-menu" data-edu-menu></aside>
+        <div class="usuarios-cuerpo">
+            <header class="usuarios-superior">
+                <div class="edu-page-title">
+                    <p class="usuarios-subtitulo">MI CUENTA</p>
+                    <h1>Mi perfil</h1>
+                    <p>Consulte sus datos personales y administre la seguridad de su cuenta.</p>
+                </div>
+                <div class="usuarios-perfil">
+                    <div><strong>Armando Mendoza</strong><small>Administrador</small></div>
+                    <span class="usuarios-avatar">AM</span>
+                </div>
+            </header>
+            <main class="usuarios-contenido perfil-contenido">
+                <div class="perfil-regreso">
+                    <a class="usuarios-rec-link" href="../Index/Index.html">← Volver al inicio</a>
+                </div>
+                <div class="perfil-columnas">
+                    <div class="perfil-lateral">
+                        <section class="perfil-tarjeta perfil-identidad" aria-labelledby="perfil-nombre">
+                            <div class="perfil-avatar-grande" aria-hidden="true">AM</div>
+                            <h2 id="perfil-nombre">Armando Mendoza</h2>
+                            <p class="perfil-cargo">Dirección · Liceo Rural Palmera</p>
+                            <div class="perfil-distintivos">
+                                <span class="perfil-etiqueta perfil-etiqueta-rol">Administrador</span>
+                                <span class="perfil-etiqueta perfil-etiqueta-estado">Cuenta activa</span>
+                            </div>
+                            <div class="perfil-dato-fijo">
+                                <span>Tipo de cuenta</span>
+                                <strong>Administrador</strong>
+                            </div>
+                        </section>
+                        <section class="perfil-tarjeta perfil-seguridad" aria-labelledby="perfil-seguridad-titulo">
+                            <div class="perfil-icono" aria-hidden="true">✧</div>
+                            <p class="perfil-eyebrow">SEGURIDAD</p>
+                            <h2 id="perfil-seguridad-titulo">Contraseña</h2>
+                            <p>Puede actualizar la contraseña de acceso cuando lo necesite.</p>
+                            <a href="CambiarContrasena.html" class="perfil-boton perfil-boton-secundario">Cambiar contraseña <span aria-hidden="true">→</span></a>
+                        </section>
+                    </div>
+                    <section class="perfil-tarjeta perfil-datos" aria-labelledby="perfil-datos-titulo">
+                        <p class="perfil-eyebrow">INFORMACIÓN PERSONAL</p>
+                        <h2 id="perfil-datos-titulo">Mis datos</h2>
+                        <p class="perfil-datos-intro">Esta es la información asociada a su cuenta de EdU Harvest.</p>
+                        <div class="perfil-info-lectura">
+                            <div><span>Nombre</span><strong>Armando</strong></div>
+                            <div><span>Primer apellido</span><strong>Mendoza</strong></div>
+                            <div class="perfil-info-correo"><span>Correo electrónico</span><strong>armando@eduharvest.test</strong></div>
+                        </div>
+                        <details class="perfil-editor">
+                            <summary class="perfil-boton perfil-boton-principal">Editar mis datos <span aria-hidden="true">✎</span></summary>
+                            <div class="perfil-editor-panel">
+                                <form class="perfil-formulario" action="#" method="post">
+                                    <h3>Actualizar información</h3>
+                                    <div class="perfil-campos">
+                                        <div class="perfil-campo">
+                                            <label for="perfil-nombre-editar">Nombre <span>*</span></label>
+                                            <input id="perfil-nombre-editar" name="nombre" type="text" value="Armando" autocomplete="given-name" required>
+                                        </div>
+                                        <div class="perfil-campo">
+                                            <label for="perfil-apellido-editar">Primer apellido <span>*</span></label>
+                                            <input id="perfil-apellido-editar" name="primer_apellido" type="text" value="Mendoza" autocomplete="family-name" required>
+                                        </div>
+                                        <div class="perfil-campo perfil-campo-ancho">
+                                            <label for="perfil-correo-editar">Correo electrónico <span>*</span></label>
+                                            <input id="perfil-correo-editar" name="correo" type="email" value="armando@eduharvest.test" autocomplete="email" required>
+                                        </div>
+                                    </div>
+                                    <div class="perfil-acciones-formulario">
+                                        <button class="perfil-boton perfil-boton-principal" type="button" disabled>Guardar cambios</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </details>
+                        <div class="perfil-nota">
+                            <span class="perfil-nota-icono" aria-hidden="true">✦</span>
+                            <p>El rol y el estado de la cuenta los administra la dirección del centro educativo.</p>
+                        </div>
+                    </section>
+                </div>
+                <p class="usuarios-pie">EdU Harvest · Liceo Rural Palmera</p>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

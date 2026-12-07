@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registrar artículo | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="inventario edu-diseno-unificado" data-edu-seccion="inventario">
+<div class="inventario-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="inventario-cuerpo">
+<header class="inventario-superior"><div class="edu-page-title"><p class="inventario-subtitulo">NUEVO ARTÍCULO</p><h1>Registrar artículo</h1><p>Complete los datos del material que ingresará al inventario.</p></div><div class="inventario-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="inventario-avatar">AM</span></div></header>
+<main class="inventario-contenido">
+<section class="inventario-presentacion edu-acciones-solamente"><div class="inventario-acciones-superiores"><a class="inventario-boton-secundario" href="ListaInventario.html">← Volver al inventario</a></div></section>
+<div class="inventario-form-layout"><section class="inventario-bloque"><p class="inventario-subtitulo">DATOS DEL ARTÍCULO</p><h2>Información del inventario</h2><form action="#" class="inventario-formulario"><div class="inventario-campos-dos">
+<label>Nombre del artículo <em>*</em><input name="nombre" placeholder="Ej. Nutrientes A" required="" type="text"/></label><label>Categoría <em>*</em><select name="categoria" required=""><option value="">Seleccione una categoría</option><option>Fertilizantes</option><option>Insumos</option><option>Semillas</option><option>Herramientas</option><option>Equipos</option><option>Otros</option></select></label>
+<label>Unidad de medida <em>*</em><input name="unidad" placeholder="Ej. L, kg, unidades, pares" required="" type="text"/></label><label>Cantidad disponible <em>*</em><input min="0" name="cantidad" placeholder="0" required="" step="any" type="number"/></label>
+<label>Cantidad mínima <em>*</em><input min="0" name="minimo" placeholder="0" required="" step="any" type="number"/></label><label>Ubicación<input name="ubicacion" placeholder="Ej. Bodega principal" type="text"/></label>
+</div><label>Descripción / observaciones<textarea name="notas" placeholder="Características del artículo o indicaciones de almacenamiento" rows="4"></textarea></label><div class="inventario-form-acciones"><a class="inventario-boton-secundario" href="ListaInventario.html">Cancelar</a><button class="inventario-boton-principal" type="button">Guardar artículo</button></div></form></section>
+<aside class="inventario-bloque inventario-ayuda"><p class="inventario-subtitulo">CONTROL DE EXISTENCIAS</p><h2>¿Cómo se calcula el stock?</h2><p>La cantidad disponible cambia con las entradas, las salidas y los ajustes que se registren.</p><div class="inventario-ayuda-item"><strong>Existencia mínima</strong><p>Cuando la cantidad disponible es igual o inferior al mínimo, el artículo se marca como «Reponer».</p></div><div class="inventario-ayuda-item"><strong>Movimientos</strong><p>Las entradas y salidas se consultan en el historial de cada artículo.</p></div></aside></div>
+<footer class="inventario-footer">EdU Harvest · Liceo Rural Palmera</footer>
+</main>
+</div>
+</div>
+</body>
+</html>

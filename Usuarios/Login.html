@@ -1,36 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="/style/style-forms.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <title>Iniciar sesión | EdU Harvest</title>
+    <link rel="stylesheet" href="../style/style.css">
 </head>
 
-<body>
-    <div class="">
-        <form action="" class="formulario-UCA">
-            <span class="titulo">Login</span>
-            <label for="">Correo o Usuario</label>
-            <input type="text" name="" id="">
+<body class="login">
 
-            <label for="">Contraseña</label>
-            <input type="text" name="" id="">
+    <header class="login-encabezado">
+        <div class="login-contenedor login-barra">
+            <a href="../Bienvenida/index.html" class="login-marca">
+                <span class="login-logo">✦</span>
+                <span>EdU Harvest</span>
+            </a>
 
-            <a class="btn-form" href="/Index/Index.html">Iniciar Sesión</a>
-            <a class="btn-form" href="/Index/Index.html">Regresar</a>
-        </form>
+            <a href="../Bienvenida/index.html" class="login-volver">
+                Volver a la bienvenida
+            </a>
+        </div>
+    </header>
 
-    </div>
+    <main class="login-principal">
+        <div class="login-tarjeta">
+
+            <section class="login-informacion">
+                <span class="login-etiqueta">HUERTA HIDROPÓNICA ESCOLAR</span>
+
+                <div>
+                    <h1>Bienvenido a<br>EdU Harvest</h1>
+                    <div class="login-linea"></div>
+                    <p>
+                        Un espacio para organizar, cuidar y dar seguimiento
+                        a nuestra huerta escolar.
+                    </p>
+                </div>
+
+                <span class="login-institucion">Liceo Rural Palmera</span>
+            </section>
+
+            <section class="login-formulario">
+                <span class="login-subtitulo">ACCESO AL SISTEMA</span>
+                <h2>Iniciar sesión</h2>
+                <p>Ingrese sus credenciales para continuar.</p>
+
+                <form>
+                    <div class="login-campo">
+                        <label for="usuario">Nombre de usuario</label>
+                        <input type="text" id="usuario" name="usuario" placeholder="Ingrese su usuario"
+                            autocomplete="username">
+                    </div>
+
+                    <div class="login-campo">
+                        <label for="contrasena">Contraseña</label>
+                        <input type="password" id="contrasena" name="contrasena" placeholder="Ingrese su contraseña"
+                            autocomplete="current-password">
+                    </div>
+
+                    <div class="login-opciones">
+
+                        <a href="RecuperarContrasena.html" class="login-recuperar">
+                            ¿Olvidó su contraseña?
+                        </a>
+
+                    </div>
+
+                    <a href="../Index/Index.html" class="login-boton login-boton-enlace">
+                        Ingresar al sistema
+                    </a>
+
+                </form>
+
+                <div class="login-pie">
+                    Acceso exclusivo para personal autorizado
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="login-footer">
+        <p>EdU Harvest · Sistema de gestión de huerta escolar</p>
+    </footer>
+
 </body>
 
 </html>

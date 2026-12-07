@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalle de cosecha | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="produccion edu-diseno-unificado" data-edu-seccion="produccion">
+<div class="produccion-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="produccion-cuerpo">
+<header class="produccion-superior"><div class="edu-page-title"><p class="produccion-subtitulo">CONSULTA DE PRODUCCIÓN</p><h1>Detalle de cosecha</h1><p>Revise el registro, la distribución y los movimientos de este lote.</p></div><div class="produccion-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="produccion-avatar">AM</span></div></header>
+<main class="produccion-contenido">
+<section class="produccion-presentacion edu-acciones-solamente"><div class="produccion-acciones-superiores"><a class="produccion-boton-secundario" href="ListaProduccion.html">← Volver a producción</a></div></section>
+<section class="produccion-bloque produccion-ficha-producto"><div class="produccion-producto-cabecera"><img alt="Lechuga" loading="lazy" src="../Informativo/assets/lechuga.jpg"/><div><p class="produccion-subtitulo">LOTE COS-026</p><h2>Lechuga</h2><p>Lechuga · Cama 1</p><span class="produccion-estado bien">Cosecha parcial</span></div></div><a class="produccion-boton-principal" href="DistribuirProduccion.html">Reservar cantidades</a></section>
+<div class="produccion-detalle-grid"><section class="produccion-bloque"><p class="produccion-subtitulo">DATOS DE LA COSECHA</p><h2>Información general</h2><dl class="produccion-datos"><div><dt>Fecha de cosecha</dt><dd>03/12/2026</dd></div><div><dt>Tipo</dt><dd>Parcial</dd></div><div><dt>Cantidad cosechada</dt><dd>40 unidades</dd></div><div><dt>Responsable</dt><dd>Beatriz Pinzón</dd></div><div><dt>Cultivo de origen</dt><dd><a href="../Cultivos/DetalleCultivo.html">Lechuga · Cama 1</a></dd></div></dl><p class="produccion-nota-info">Los lotes mantienen su propia unidad de medida y el historial de ajustes.</p><button class="produccion-boton-secundario" popovertarget="ajustar-cosecha" type="button">Corregir cantidad</button></section>
+<section class="produccion-bloque"><p class="produccion-subtitulo">SALDOS Y DESTINOS</p><h2>Distribución del lote</h2><dl class="produccion-datos"><div><dt>Total cosechado</dt><dd>40 unidades</dd></div><div><dt>Reservado para venta</dt><dd>22 unidades</dd></div><div><dt>Vendido</dt><dd>8 unidades</dd></div><div><dt>Disponible para vender</dt><dd>14 unidades</dd></div><div><dt>Reservado para comedor</dt><dd>12 unidades</dd></div><div><dt>Entregado al comedor</dt><dd>5 unidades</dd></div><div><dt>Pendiente para comedor</dt><dd>7 unidades</dd></div><div><dt>Sin asignar</dt><dd>6 unidades</dd></div></dl></section></div>
+<section class="produccion-bloque"><div class="produccion-bloque-cabecera"><div><p class="produccion-subtitulo">TRAZABILIDAD</p><h2>Movimientos del lote</h2></div></div><div class="produccion-linea-tiempo produccion-linea-horizontal"><article><strong>Cosecha registrada</strong><small>03/12/2026 · Beatriz Pinzón</small><p>40 unidades de lechuga.</p></article><article><strong>Reserva para venta</strong><small>03/12/2026 · Armando Mendoza</small><p>22 unidades apartadas.</p></article><article><strong>Reserva para comedor</strong><small>04/12/2026 · Beatriz Pinzón</small><p>12 unidades apartadas.</p></article></div></section>
+<div class="produccion-modal" id="ajustar-cosecha" popover="auto"><p class="produccion-subtitulo">AJUSTE DE PRODUCCIÓN</p><h2>Corregir cantidad</h2><p>El ajuste debe conservar lo ya reservado, vendido y entregado.</p><label>Nueva cantidad <em>*</em><input min="0" placeholder="Cantidad corregida" step="any" type="number"/></label><label>Motivo del ajuste <em>*</em><textarea placeholder="Explique la corrección" rows="3"></textarea></label><div class="produccion-modal-acciones"><button class="produccion-boton-secundario" popovertarget="ajustar-cosecha" popovertargetaction="hide" type="button">Cancelar</button><button class="produccion-boton-principal" type="button">Guardar ajuste</button></div></div>
+<footer class="produccion-footer">EdU Harvest · Liceo Rural Palmera</footer>
+</main>
+</div>
+</div>
+</body>
+</html>

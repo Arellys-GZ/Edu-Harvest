@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reportes | EdU Harvest</title><link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="reportes edu-diseno-unificado" data-edu-seccion="reportes">
+<div class="reportes-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="reportes-cuerpo">
+<header class="reportes-superior"><div class="edu-page-title"><p class="reportes-subtitulo">DOCUMENTACIÓN DE LA HUERTA</p><h1>Reportes</h1><p>Seleccione el tipo de documento y configure los filtros para generar un reporte en PDF.</p></div><div class="reportes-perfil"><div><strong>Armando Mendoza</strong><small>Administrador</small></div><span class="reportes-avatar">AM</span></div></header>
+<main class="reportes-contenido">
+
+<section aria-labelledby="modulos-title" class="reportes-seccion">
+<div class="reportes-seccion-cabecera"><div><p class="reportes-subtitulo">CONSULTAS POR ÁREA</p><h2 id="modulos-title">Reportes por módulo</h2><p>Seleccione la información que necesita consultar.</p></div></div>
+<div class="reportes-cuadricula"><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">♧</span><span class="reportes-formato">PDF</span></div>
+<h3>Cultivos</h3><p>Registros activos y finalizados, especies y seguimiento.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-cultivos" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">◈</span><span class="reportes-formato">PDF</span></div>
+<h3>Producción</h3><p>Cosechas, cantidades obtenidas y destino de los productos.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-produccion" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">▤</span><span class="reportes-formato">PDF</span></div>
+<h3>Actividades</h3><p>Labores y mantenimientos por fecha, sección y responsable.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-actividades" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">▦</span><span class="reportes-formato">PDF</span></div>
+<h3>Inventario</h3><p>Existencias, consumo de materiales y movimientos.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-inventario" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">◉</span><span class="reportes-formato">PDF</span></div>
+<h3>Ventas</h3><p>Ventas registradas por producto, período y método de pago.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-ventas" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">◌</span><span class="reportes-formato">PDF</span></div>
+<h3>Gastos</h3><p>Egresos clasificados por categoría y forma de pago.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-gastos" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article></div>
+</section>
+<section aria-labelledby="consolidados-title" class="reportes-seccion">
+<div class="reportes-seccion-cabecera"><div><p class="reportes-subtitulo">INFORMACIÓN CONJUNTA</p><h2 id="consolidados-title">Reportes consolidados</h2><p>Genere documentos que reúnen información de distintas áreas.</p></div></div>
+<div class="reportes-cuadricula"><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">▥</span><span class="reportes-formato">PDF</span></div>
+<h3>Informe general</h3><p>Documento con la información general de la huerta.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-general" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">₡</span><span class="reportes-formato">PDF</span></div>
+<h3>Informe financiero</h3><p>Ingresos, egresos y resultado económico del período.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-financiero" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article><article class="reportes-tarjeta">
+<div class="reportes-tarjeta-superior"><span aria-hidden="true" class="reportes-icono">⇄</span><span class="reportes-formato">PDF</span></div>
+<h3>Comparar períodos</h3><p>Comparación de producción y movimientos financieros.</p>
+<button class="reportes-boton-secundario reportes-configurar" popovertarget="modal-comparacion" type="button">Configurar reporte <span aria-hidden="true">→</span></button>
+</article></div>
+</section>
+<footer class="reportes-footer">EdU Harvest · Liceo Rural Palmera</footer>
+</main>
+</div>
+</div>
+<div aria-labelledby="titulo-cultivos" class="reportes-modal" id="modal-cultivos" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">♧</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-cultivos" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-cultivos">Reporte de cultivos</h2>
+<p class="reportes-modal-explicacion">Registros activos y finalizados, especies y seguimiento.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="cultivos"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-cultivos"><span>Desde</span><input id="rep-fecha_inicio-cultivos" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-cultivos"><span>Hasta</span><input id="rep-fecha_fin-cultivos" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-estado-cultivos"><span>Estado</span><select id="rep-estado-cultivos" name="estado"><option value="todos">Todos los estados</option><option value="activo">Activos</option><option value="finalizado">Finalizados</option><option value="perdido">Perdidos</option></select></label><label class="reportes-campo" for="rep-especie-cultivos"><span>Especie</span><input id="rep-especie-cultivos" name="especie" placeholder="Todas las especies" type="text"/></label></div>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-cultivos" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-produccion" class="reportes-modal" id="modal-produccion" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">◈</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-produccion" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-produccion">Reporte de producción</h2>
+<p class="reportes-modal-explicacion">Cosechas, cantidades obtenidas y destino de los productos.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="produccion"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-produccion"><span>Desde</span><input id="rep-fecha_inicio-produccion" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-produccion"><span>Hasta</span><input id="rep-fecha_fin-produccion" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-tipo_cosecha-produccion"><span>Tipo de cosecha</span><select id="rep-tipo_cosecha-produccion" name="tipo_cosecha"><option value="todas">Todas</option><option value="parcial">Parcial</option><option value="final">Final</option></select></label><label class="reportes-campo" for="rep-destino-produccion"><span>Destino</span><select id="rep-destino-produccion" name="destino"><option value="todos">Todos los destinos</option><option value="venta">Venta</option><option value="comedor">Comedor</option><option value="otro">Otros</option></select></label></div><label class="reportes-campo" for="rep-cultivo-produccion"><span>Especie o cultivo</span><input id="rep-cultivo-produccion" name="cultivo" placeholder="Todos los cultivos" type="text"/></label>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-produccion" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-actividades" class="reportes-modal" id="modal-actividades" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">▤</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-actividades" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-actividades">Reporte de actividades</h2>
+<p class="reportes-modal-explicacion">Labores y mantenimientos por fecha, sección y responsable.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="actividades"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-actividades"><span>Desde</span><input id="rep-fecha_inicio-actividades" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-actividades"><span>Hasta</span><input id="rep-fecha_fin-actividades" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-tipo_labor-actividades"><span>Tipo de labor</span><select id="rep-tipo_labor-actividades" name="tipo_labor"><option value="todos">Todas las labores</option><option value="actividad">Actividad</option><option value="mantenimiento">Mantenimiento</option></select></label><label class="reportes-campo" for="rep-seccion-actividades"><span>Sección</span><input id="rep-seccion-actividades" name="seccion" placeholder="Ej. 7-1 (opcional)" type="text"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-responsable-actividades"><span>Responsable</span><input id="rep-responsable-actividades" name="responsable" placeholder="Todos los responsables" type="text"/></label><label class="reportes-campo" for="rep-cultivo-actividades"><span>Cultivo o área</span><input id="rep-cultivo-actividades" name="cultivo" placeholder="Todos" type="text"/></label></div>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-actividades" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-inventario" class="reportes-modal" id="modal-inventario" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">▦</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-inventario" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-inventario">Reporte de inventario</h2>
+<p class="reportes-modal-explicacion">Existencias, consumo de materiales y movimientos.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="inventario"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-inventario"><span>Desde</span><input id="rep-fecha_inicio-inventario" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-inventario"><span>Hasta</span><input id="rep-fecha_fin-inventario" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-categoria-inventario"><span>Categoría</span><select id="rep-categoria-inventario" name="categoria"><option value="todas">Todas las categorías</option><option value="fertilizantes">Fertilizantes</option><option value="insumos">Insumos</option><option value="herramientas">Herramientas</option><option value="otros">Otros</option></select></label><label class="reportes-campo" for="rep-tipo_movimiento-inventario"><span>Movimiento</span><select id="rep-tipo_movimiento-inventario" name="tipo_movimiento"><option value="todos">Todos los movimientos</option><option value="entrada">Entradas</option><option value="salida">Salidas</option><option value="ajuste">Ajustes</option></select></label></div><label class="reportes-campo" for="rep-estado-inventario"><span>Estado de existencias</span><select id="rep-estado-inventario" name="estado"><option value="todos">Todos</option><option value="disponible">Disponible</option><option value="reponer">Por reponer</option></select></label>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-inventario" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-ventas" class="reportes-modal" id="modal-ventas" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">◉</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-ventas" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-ventas">Reporte de ventas</h2>
+<p class="reportes-modal-explicacion">Ventas registradas por producto, período y método de pago.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="ventas"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-ventas"><span>Desde</span><input id="rep-fecha_inicio-ventas" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-ventas"><span>Hasta</span><input id="rep-fecha_fin-ventas" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-metodo_pago-ventas"><span>Método de pago</span><select id="rep-metodo_pago-ventas" name="metodo_pago"><option value="todos">Todos los métodos</option><option value="efectivo">Efectivo</option><option value="tarjeta">Tarjeta</option><option value="sinpe_movil">SINPE Móvil</option><option value="trueque">Trueque</option></select></label><label class="reportes-campo" for="rep-producto-ventas"><span>Producto</span><input id="rep-producto-ventas" name="producto" placeholder="Todos los productos" type="text"/></label></div>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-ventas" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-gastos" class="reportes-modal" id="modal-gastos" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">◌</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-gastos" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-gastos">Reporte de gastos</h2>
+<p class="reportes-modal-explicacion">Egresos clasificados por categoría y forma de pago.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="gastos"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-gastos"><span>Desde</span><input id="rep-fecha_inicio-gastos" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-gastos"><span>Hasta</span><input id="rep-fecha_fin-gastos" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-categoria-gastos"><span>Categoría</span><select id="rep-categoria-gastos" name="categoria"><option value="todas">Todas las categorías</option><option value="insumos">Insumos</option><option value="herramientas">Herramientas</option><option value="mantenimiento">Mantenimiento</option><option value="otros">Otros</option></select></label><label class="reportes-campo" for="rep-metodo_pago-gastos"><span>Método de pago</span><select id="rep-metodo_pago-gastos" name="metodo_pago"><option value="todos">Todos los métodos</option><option value="efectivo">Efectivo</option><option value="tarjeta">Tarjeta</option><option value="sinpe_movil">SINPE Móvil</option><option value="trueque">Trueque</option></select></label></div>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-gastos" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-general" class="reportes-modal" id="modal-general" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">▥</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-general" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-general">Reporte de información general</h2>
+<p class="reportes-modal-explicacion">Documento con la información general de la huerta.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="general"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-general"><span>Desde</span><input id="rep-fecha_inicio-general" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-general"><span>Hasta</span><input id="rep-fecha_fin-general" name="fecha_fin" type="date"/></label></div><label class="reportes-campo" for="rep-contenido-general"><span>Información a incluir</span><select id="rep-contenido-general" name="contenido"><option value="completo">Cultivos, actividades, inventario y producción</option><option value="operativo">Cultivos, actividades y producción</option><option value="recursos">Inventario y producción</option></select></label>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-general" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-financiero" class="reportes-modal" id="modal-financiero" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">₡</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-financiero" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-financiero">Reporte de resultado financiero</h2>
+<p class="reportes-modal-explicacion">Ingresos, egresos y resultado económico del período.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="financiero"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-fecha_inicio-financiero"><span>Desde</span><input id="rep-fecha_inicio-financiero" name="fecha_inicio" type="date"/></label><label class="reportes-campo" for="rep-fecha_fin-financiero"><span>Hasta</span><input id="rep-fecha_fin-financiero" name="fecha_fin" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-movimiento-financiero"><span>Movimiento</span><select id="rep-movimiento-financiero" name="movimiento"><option value="todos">Ingresos y gastos</option><option value="ingresos">Solo ingresos</option><option value="gastos">Solo gastos</option></select></label><label class="reportes-campo" for="rep-metodo_pago-financiero"><span>Método de pago</span><select id="rep-metodo_pago-financiero" name="metodo_pago"><option value="todos">Todos los métodos</option><option value="efectivo">Efectivo</option><option value="tarjeta">Tarjeta</option><option value="sinpe_movil">SINPE Móvil</option><option value="trueque">Trueque</option></select></label></div>
+<p class="reportes-nota">Puede dejar las fechas en blanco para incluir todos los registros.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-financiero" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div><div aria-labelledby="titulo-comparacion" class="reportes-modal" id="modal-comparacion" popover="auto" role="dialog">
+<div class="reportes-modal-superior"><span aria-hidden="true" class="reportes-icono">⇄</span><button aria-label="Cerrar" class="reportes-cerrar" popovertarget="modal-comparacion" popovertargetaction="hide" type="button">×</button></div>
+<p class="reportes-subtitulo">CONFIGURAR DOCUMENTO</p><h2 id="titulo-comparacion">Reporte de comparación de períodos</h2>
+<p class="reportes-modal-explicacion">Comparación de producción y movimientos financieros.</p>
+<form action="Reportes.html" class="reportes-formulario" method="get">
+<input name="reporte" type="hidden" value="comparacion"/><input name="formato" type="hidden" value="pdf"/>
+<div class="reportes-campos"><label class="reportes-campo" for="rep-periodo1_inicio-comparacion"><span>Período 1 · Desde</span><input id="rep-periodo1_inicio-comparacion" name="periodo1_inicio" required="" type="date"/></label><label class="reportes-campo" for="rep-periodo1_fin-comparacion"><span>Período 1 · Hasta</span><input id="rep-periodo1_fin-comparacion" name="periodo1_fin" required="" type="date"/></label></div><div class="reportes-campos"><label class="reportes-campo" for="rep-periodo2_inicio-comparacion"><span>Período 2 · Desde</span><input id="rep-periodo2_inicio-comparacion" name="periodo2_inicio" required="" type="date"/></label><label class="reportes-campo" for="rep-periodo2_fin-comparacion"><span>Período 2 · Hasta</span><input id="rep-periodo2_fin-comparacion" name="periodo2_fin" required="" type="date"/></label></div><label class="reportes-campo" for="rep-area-comparacion"><span>Comparar</span><select id="rep-area-comparacion" name="area"><option value="completo">Producción e información financiera</option><option value="produccion">Solo producción</option><option value="financiero">Solo ingresos y gastos</option></select></label>
+<p class="reportes-nota">Seleccione los dos intervalos que desea comparar.</p>
+<div class="reportes-acciones-modal"><button class="reportes-boton-secundario" popovertarget="modal-comparacion" popovertargetaction="hide" type="button">Cancelar</button><button class="reportes-boton-principal" type="submit">Generar PDF</button></div>
+</form>
+</div>
+</body></html>

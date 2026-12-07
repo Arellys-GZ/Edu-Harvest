@@ -1,45 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
 
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuevo usuario</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="/style/style-forms.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Six+Caps&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nuevo usuario | EdU Harvest</title>
+<link href="../style/style.css" rel="stylesheet"/>
+<script defer="" src="../Menu/menu.js"></script></head>
+<body class="usuarios edu-diseno-unificado" data-edu-seccion="usuarios">
+<div class="usuarios-estructura">
+<aside class="edu-menu" data-edu-menu=""></aside>
+<div class="usuarios-cuerpo">
+<header class="usuarios-superior"><div class="edu-page-title">
+<p class="usuarios-subtitulo">ADMINISTRACIÓN DEL SISTEMA</p>
+<h1>Nuevo usuario</h1>
+<p>Registre al personal autorizado para ingresar a EdU Harvest.</p>
+</div>
 
-<body>
-    <div class="">
-        <form action="" class="formulario-UCA">
-            <span class="titulo">Nuevo usuario</span>
-            <label for="">Nombre</label>
-            <input type="text" name="" id="">
+<div class="usuarios-perfil">
+<div>
+<strong>Armando Mendoza</strong>
+<small>Administrador</small>
+</div>
+<span class="usuarios-avatar">AM</span>
+</div>
+</header>
+<main class="usuarios-contenido">
+<div class="usuarios-presentacion usuarios-form-presentacion edu-acciones-solamente">
 
-            <label for="">Primer Apellido</label>
-            <input type="text" name="" id="">
-
-            <label for="">Correo</label>
-            <input type="text" name="" id="">
-
-            <label for="">Nombre de usuario</label>
-            <input type="text" name="" id="">
-
-            <label for="">Contraseña</label>
-            <input type="text" name="" id="">
-
-            <a class="btn-form" href="/Usuarios/ListaUsuarios.html">Agregar</a>
-            <a class="btn-form" href="/Usuarios/ListaUsuarios.html">Regresar</a>
-        </form>
-
-    </div>
+<a class="usuarios-form-volver" href="ListaUsuarios.html">← Volver a usuarios</a>
+</div>
+<div class="usuarios-form-distribucion">
+<section aria-labelledby="usuarios-form-titulo" class="usuarios-form-tarjeta">
+<div class="usuarios-form-cabecera">
+<div>
+<p class="usuarios-subtitulo">DATOS DEL PERSONAL</p>
+<h2 id="usuarios-form-titulo">Información del usuario</h2>
+<p>Complete los datos para crear una cuenta nueva.</p>
+</div>
+<span class="usuarios-form-paso">01 / 01</span>
+</div>
+<form action="#" class="usuarios-formulario" method="get">
+<div class="usuarios-form-grupo">
+<h3>Datos personales</h3>
+<div class="usuarios-form-cuadricula">
+<div class="usuarios-form-campo">
+<label for="nombre">Nombre <span>*</span></label>
+<input autocomplete="given-name" id="nombre" name="nombre" placeholder="Ej. Sandra" required="" type="text"/>
+</div>
+<div class="usuarios-form-campo">
+<label for="primer-apellido">Primer apellido <span>*</span></label>
+<input autocomplete="family-name" id="primer-apellido" name="primer-apellido" placeholder="Ej. Patiño" required="" type="text"/>
+</div>
+<div class="usuarios-form-campo">
+<label for="segundo-apellido">Segundo apellido</label>
+<input id="segundo-apellido" name="segundo-apellido" placeholder="Opcional" type="text"/>
+</div>
+<div class="usuarios-form-campo">
+<label for="correo">Correo electrónico <span>*</span></label>
+<input autocomplete="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required="" type="email"/>
+</div>
+</div>
+</div>
+<div class="usuarios-form-separador"></div>
+<div class="usuarios-form-grupo">
+<h3>Datos de acceso</h3>
+<div class="usuarios-form-cuadricula">
+<div class="usuarios-form-campo">
+<label for="usuario">Nombre de usuario <span>*</span></label>
+<input autocomplete="off" id="usuario" name="usuario" placeholder="Ej. spatino" required="" type="text"/>
+</div>
+<div class="usuarios-form-campo">
+<label for="rol">Rol asignado <span>*</span></label>
+<select id="rol" name="rol" required="">
+<option selected="" value="profesor">Profesor</option>
+<option value="administrador">Administrador</option>
+</select>
+</div>
+<div class="usuarios-form-campo">
+<label for="estado">Estado de la cuenta <span>*</span></label>
+<select id="estado" name="estado" required="">
+<option selected="" value="activo">Activo</option>
+<option value="inactivo">Inactivo</option>
+</select>
+</div>
+</div>
+</div>
+<div class="usuarios-form-botones">
+<a class="usuarios-form-cancelar" href="ListaUsuarios.html">Cancelar</a>
+<button class="usuarios-form-guardar" disabled="" type="button">Guardar usuario</button>
+</div>
+</form>
+</section>
+<aside aria-label="Ayuda sobre cuentas y roles" class="usuarios-form-lateral">
+<section class="usuarios-form-ayuda">
+<span class="usuarios-form-ayuda-icono">✦</span>
+<p class="usuarios-subtitulo">EDU HARVEST</p>
+<h2>Un acceso para cada docente</h2>
+<p>El director administra las cuentas del personal que participa en la huerta escolar.</p>
+<div class="usuarios-form-dato"><strong>06</strong><span>Usuarios</span></div>
+</section>
+<section class="usuarios-form-roles">
+<h2>Roles del sistema</h2>
+<div class="usuarios-form-rol">
+<span class="usuarios-form-rol-icono">✎</span>
+<div><strong>Profesor</strong><p>Registra y consulta la información operativa de la huerta.</p></div>
+</div>
+<div class="usuarios-form-rol">
+<span class="usuarios-form-rol-icono">♜</span>
+<div><strong>Administrador</strong><p>Acceso completo, incluida la gestión de usuarios y finanzas.</p></div>
+</div>
+<p class="usuarios-form-limite">El rol de administrador está reservado para la dirección.</p>
+</section>
+</aside>
+</div>
+<p class="usuarios-pie">EdU Harvest · Liceo Rural Palmera</p>
+</main>
+</div>
+</div>
 </body>
-
 </html>
