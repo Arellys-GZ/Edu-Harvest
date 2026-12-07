@@ -74,8 +74,39 @@ body{
     object-fit: cover;
     object-position: center;
 }
+.img-index {
+    min-height: 100vh;                
+    background-image: url("https://scontent.fsyq8-1.fna.fbcdn.net/v/t39.30808-6/654229414_1581217514008584_6413979636874621564_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1024&ctp=s1536x1024&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=p6XFZSbDmtIQ7kNvwHhsL9K&_nc_oc=Adq9u-LydxPkN24aTKGikPxa2h_tG7ZoOHE_gsaZ-MEwaThJrwp5jBB6F98i3xT0y5o&_nc_zt=23&_nc_ht=scontent.fsyq8-1.fna&_nc_gid=CoCT06nBDlMdZjHgNcqH2g&_nc_ss=7b3a8&oh=00_AQU535cVfYpUyzE2-6hYOLPaQS8dgz7tJooBJ5ItXm5GLw&oe=6B1BF511");
+    background-size: cover;            
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;      /* opcional: efecto parallax al hacer scroll */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+/* Capa oscura para que el texto se lea bien sobre la foto */
+.img-index::before {
+    content: "";
+    position: absolute;
+    inset: 0;                          /* top, right, bottom y left en 0 */
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* El contenido va encima de la capa oscura */
+.index-contenido {
+    position: relative;
+    z-index: 1;
+}
 .btn-DCul{
     margin-bottom: 10px;
+    background-color: #70cb3b;
+    border: 2px outset #767676;
+    border-radius: 10%;
 }
 
 .grid{

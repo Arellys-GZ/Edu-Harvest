@@ -83,118 +83,251 @@
         </section>
     </div>
     <div class="vista-actividades">
-        <ul class="nav nav-tabs" id="myTab" role="tablist">
-            <li class="nav-item" role="presentation">
-                <button class="nav-link active btn-meses" id="enero-tab" data-bs-toggle="tab" data-bs-target="#enero-tab-pane"
-                    type="button" role="tab" aria-controls="enero-tab-pane" aria-selected="true">Enero</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="febrero-tab" data-bs-toggle="tab" data-bs-target="#febrero-tab-pane"
-                    type="button" role="tab" aria-controls="febrero-tab-pane" aria-selected="true">Febrero</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="marzo-tab" data-bs-toggle="tab" data-bs-target="#marzo-tab-pane"
-                    type="button" role="tab" aria-controls="marzo-tab-pane" aria-selected="true">Marzo</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="abril-tab" data-bs-toggle="tab" data-bs-target="#abril-tab-pane"
-                    type="button" role="tab" aria-controls="abril-tab-pane" aria-selected="true">Abril</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="mayo-tab" data-bs-toggle="tab" data-bs-target="#mayo-tab-pane"
-                    type="button" role="tab" aria-controls="mayo-tab-pane" aria-selected="true">Mayo</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="junio-tab" data-bs-toggle="tab" data-bs-target="#junio-tab-pane"
-                    type="button" role="tab" aria-controls="junio-tab-pane" aria-selected="true">Junio</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="julio-tab" data-bs-toggle="tab" data-bs-target="#julio-tab-pane"
-                    type="button" role="tab" aria-controls="julio-tab-pane" aria-selected="true">Julio</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="agosto-tab" data-bs-toggle="tab" data-bs-target="#agosto-tab-pane"
-                    type="button" role="tab" aria-controls="agosto-tab-pane" aria-selected="true">Agosto</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="setiembre-tab" data-bs-toggle="tab" data-bs-target="#setiembre-tab-pane"
-                    type="button" role="tab" aria-controls="setiembre-tab-pane" aria-selected="true">Septiembre</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="octubre-tab" data-bs-toggle="tab" data-bs-target="#octubre-tab-pane"
-                    type="button" role="tab" aria-controls="octubre-tab-pane" aria-selected="true">Octubre</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="noviembre-tab" data-bs-toggle="tab" data-bs-target="#noviembre-tab-pane"
-                    type="button" role="tab" aria-controls="noviembre-tab-pane" aria-selected="true">Noviembre</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link btn-meses" id="diciembre-tab" data-bs-toggle="tab" data-bs-target="#diciembre-tab-pane"
-                    type="button" role="tab" aria-controls="diciembre-tab-pane" aria-selected="true">Diciembre</button>
-            </li>
-        </ul>
-        <div class="tab-content" id="myTabContent">
-            <div class="tab-pane show active" id="enero-tab-pane" role="tabpanel" aria-labelledby="home-tab"
-                tabindex="0">
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active btn-meses" id="enero-tab" data-bs-toggle="tab" data-bs-target="#enero-tab-pane"
+                type="button" role="tab" aria-controls="enero-tab-pane" aria-selected="true">Enero</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="febrero-tab" data-bs-toggle="tab" data-bs-target="#febrero-tab-pane"
+                type="button" role="tab" aria-controls="febrero-tab-pane" aria-selected="false">Febrero</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="marzo-tab" data-bs-toggle="tab" data-bs-target="#marzo-tab-pane"
+                type="button" role="tab" aria-controls="marzo-tab-pane" aria-selected="false">Marzo</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="abril-tab" data-bs-toggle="tab" data-bs-target="#abril-tab-pane"
+                type="button" role="tab" aria-controls="abril-tab-pane" aria-selected="false">Abril</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="mayo-tab" data-bs-toggle="tab" data-bs-target="#mayo-tab-pane"
+                type="button" role="tab" aria-controls="mayo-tab-pane" aria-selected="false">Mayo</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="junio-tab" data-bs-toggle="tab" data-bs-target="#junio-tab-pane"
+                type="button" role="tab" aria-controls="junio-tab-pane" aria-selected="false">Junio</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="julio-tab" data-bs-toggle="tab" data-bs-target="#julio-tab-pane"
+                type="button" role="tab" aria-controls="julio-tab-pane" aria-selected="false">Julio</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="agosto-tab" data-bs-toggle="tab" data-bs-target="#agosto-tab-pane"
+                type="button" role="tab" aria-controls="agosto-tab-pane" aria-selected="false">Agosto</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="setiembre-tab" data-bs-toggle="tab" data-bs-target="#setiembre-tab-pane"
+                type="button" role="tab" aria-controls="setiembre-tab-pane" aria-selected="false">Septiembre</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="octubre-tab" data-bs-toggle="tab" data-bs-target="#octubre-tab-pane"
+                type="button" role="tab" aria-controls="octubre-tab-pane" aria-selected="false">Octubre</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="noviembre-tab" data-bs-toggle="tab" data-bs-target="#noviembre-tab-pane"
+                type="button" role="tab" aria-controls="noviembre-tab-pane" aria-selected="false">Noviembre</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link btn-meses" id="diciembre-tab" data-bs-toggle="tab" data-bs-target="#diciembre-tab-pane"
+                type="button" role="tab" aria-controls="diciembre-tab-pane" aria-selected="false">Diciembre</button>
+        </li>
+    </ul>
 
-                <div class="tablas">
-                    <table class="table">
-                        <thead>
-                            <tr class="theme-primary">
-                                <th scope="col">Id</th>
-                                <th scope="col">Fecha</th>
-                                <th scope="col">Tipo</th>
-                                <th scope="col">Descripcion</th>
-                                <th scope="col">Grupo</th>
-                                <th scope="col">Profesor</th>
-                                <th scope="col">Cultivo</th>
-                                <th scope="col">Acciones</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">1</th>
-                                <td>24/01/2026</td>
-                                <td>Actividad</td>
-                                <td>Trasplante de plántulas a la torre</td>
-                                <td>8A</td>
-                                <td>Guillermo Diáz</td>
-                                <td>Lechuga romana</td>
-                                <td>
-                                    <button>Detalles</button>
-                                </td>
-                            </tr>
-                            <tr>
-                                <th scope="row">2</th>
-                                <td>26/01/2026</td>
-                                <td>Mantenimiento</td>
-                                <td>Limpieza de canales y revisión de la solución nutritivao</td>
-                                <td>9B</td>
-                                <td>Ruben Doblas</td>
-                                <td>Mantenimiento general</td>
-                                <td>
-                                    <button>Detalles</button>
-                                </td>
-                            </tr>
-                            <tr>
-                                <th scope="row">3</th>
-                                <td>28/01/2026</td>
-                                <td>Actividad</td>
-                                <td>Medición de crecimiento y registro de observaciones</td>
-                                <td>7C</td>
-                                <td>Samuel de Luque</td>
-                                <td>Tomate cherry</td>
-                                <td>
-                                    <button>Detalles</button>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+    <div class="tab-content" id="myTabContent">
 
+        <!-- ENERO -->
+        <div class="tab-pane fade show active" id="enero-tab-pane" role="tabpanel" aria-labelledby="enero-tab"
+            tabindex="0">
+            <div class="tablas">
+                <table class="table">
+                    <thead>
+                        <tr class="theme-primary">
+                            <th scope="col">Id</th>
+                            <th scope="col">Fecha</th>
+                            <th scope="col">Tipo</th>
+                            <th scope="col">Descripcion</th>
+                            <th scope="col">Grupo</th>
+                            <th scope="col">Profesor</th>
+                            <th scope="col">Cultivo</th>
+                            <th scope="col">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>24/01/2026</td>
+                            <td>Actividad</td>
+                            <td>Trasplante de plántulas a la torre</td>
+                            <td>8A</td>
+                            <td>Guillermo Diáz</td>
+                            <td>Lechuga romana</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td>26/01/2026</td>
+                            <td>Mantenimiento</td>
+                            <td>Limpieza de canales y revisión de la solución nutritiva</td>
+                            <td>9B</td>
+                            <td>Ruben Doblas</td>
+                            <td>Mantenimiento general</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td>28/01/2026</td>
+                            <td>Actividad</td>
+                            <td>Medición de crecimiento y registro de observaciones</td>
+                            <td>7C</td>
+                            <td>Samuel de Luque</td>
+                            <td>Tomate cherry</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
+
+        <!-- FEBRERO -->
+        <div class="tab-pane fade" id="febrero-tab-pane" role="tabpanel" aria-labelledby="febrero-tab"
+            tabindex="0">
+            <div class="tablas">
+                <table class="table">
+                    <thead>
+                        <tr class="theme-primary">
+                            <th scope="col">Id</th>
+                            <th scope="col">Fecha</th>
+                            <th scope="col">Tipo</th>
+                            <th scope="col">Descripcion</th>
+                            <th scope="col">Grupo</th>
+                            <th scope="col">Profesor</th>
+                            <th scope="col">Cultivo</th>
+                            <th scope="col">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">4</th>
+                            <td>03/02/2026</td>
+                            <td>Actividad</td>
+                            <td>Siembra de semillas de culantro en bandejas</td>
+                            <td>7A</td>
+                            <td>Guillermo Diáz</td>
+                            <td>Culantro</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">5</th>
+                            <td>10/02/2026</td>
+                            <td>Mantenimiento</td>
+                            <td>Revisión del pH y la conductividad de la solución nutritiva</td>
+                            <td>9B</td>
+                            <td>Ruben Doblas</td>
+                            <td>Mantenimiento general</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">6</th>
+                            <td>17/02/2026</td>
+                            <td>Actividad</td>
+                            <td>Cosecha de lechuga y pesaje de la producción</td>
+                            <td>8A</td>
+                            <td>Samuel de Luque</td>
+                            <td>Lechuga romana</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">7</th>
+                            <td>24/02/2026</td>
+                            <td>Actividad</td>
+                            <td>Poda de brotes laterales y colocación de tutores</td>
+                            <td>7C</td>
+                            <td>Guillermo Diáz</td>
+                            <td>Tomate cherry</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- MARZO -->
+        <div class="tab-pane fade" id="marzo-tab-pane" role="tabpanel" aria-labelledby="marzo-tab"
+            tabindex="0">
+            <div class="tablas">
+                <table class="table">
+                    <thead>
+                        <tr class="theme-primary">
+                            <th scope="col">Id</th>
+                            <th scope="col">Fecha</th>
+                            <th scope="col">Tipo</th>
+                            <th scope="col">Descripcion</th>
+                            <th scope="col">Grupo</th>
+                            <th scope="col">Profesor</th>
+                            <th scope="col">Cultivo</th>
+                            <th scope="col">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">8</th>
+                            <td>03/03/2026</td>
+                            <td>Mantenimiento</td>
+                            <td>Limpieza de la bomba de agua y revisión de mangueras</td>
+                            <td>9B</td>
+                            <td>Ruben Doblas</td>
+                            <td>Mantenimiento general</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">9</th>
+                            <td>10/03/2026</td>
+                            <td>Actividad</td>
+                            <td>Trasplante de albahaca a mesa de cultivo</td>
+                            <td>7A</td>
+                            <td>Samuel de Luque</td>
+                            <td>Albahaca</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">10</th>
+                            <td>17/03/2026</td>
+                            <td>Actividad</td>
+                            <td>Cosecha de culantro y entrega al comedor escolar</td>
+                            <td>8A</td>
+                            <td>Guillermo Diáz</td>
+                            <td>Culantro</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">11</th>
+                            <td>24/03/2026</td>
+                            <td>Actividad</td>
+                            <td>Control de plagas y revisión del estado de las hojas</td>
+                            <td>7C</td>
+                            <td>Samuel de Luque</td>
+                            <td>Chile dulce</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">12</th>
+                            <td>31/03/2026</td>
+                            <td>Mantenimiento</td>
+                            <td>Renovación de la solución nutritiva de la torre</td>
+                            <td>9B</td>
+                            <td>Ruben Doblas</td>
+                            <td>Mantenimiento general</td>
+                            <td><button class="btn-agregar">Detalles</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
     </div>
+</div>
+    
 
 
 
